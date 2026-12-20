@@ -164,7 +164,7 @@ The guide has its own immutable revision graph, separate from the repository's G
 
 This model makes the editing unit a section with explicit evidence dependencies. A changed source reference may affect more than one section; those dependencies are shown before any regeneration.
 
-## AI backend choices, cost, and privacy
+## AI backend choices and privacy
 
 Code Atlas 0.1 offers the user's connected Codex account for AI work. The user configures the connection, supported model/reasoning settings, and a revocable project/snapshot source grant once. Each submitted question is explicit send intent. The app finds the relevant captured code and revalidates account, snapshot and grant boundaries in the background; it does not expose per-request file selection, a request manifest, or a manual answer-acceptance gate. Locally validated sections are saved automatically. Provider failures preserve earlier answers and offer a clear next action. No API key or silent provider fallback is used.
 
@@ -237,7 +237,7 @@ The build order and independent issue scopes are tracked in Kata. PR Guide is de
 |---|---|
 | Model writes shallow, generic summaries | Generate one file at a time from real declarations/relations/tests; demand anchored claims; benchmark output depth and require human acceptance. |
 | Static analysis is mistaken for runtime truth | Label relationship confidence and inference; never infer execution order from import edges alone. |
-| User code is sent without understanding the exposure | Show exact context and unpaid-service terms before each request; no request until explicit consent; keep local mode useful. |
+| User code is sent without understanding the exposure | Show exact context and provider disclosures before each request; no request until explicit consent; keep local mode useful. |
 | A small source change causes a full rebuild | Stable section/claim/anchor IDs and explicit dependency fingerprints determine which sections and assets are affected. |
 | TTS mangles code | Keep spoken prose separate from visible source; never synthesize raw source by default; preview and edit speech first. |
 | Repository is too large or unusual | Bound reads and parser work, show every skip reason, preserve text browsing, and avoid claiming universal language support. |
