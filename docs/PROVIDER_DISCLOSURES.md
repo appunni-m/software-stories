@@ -20,4 +20,4 @@ Repository snapshots, generated explanations and narration audio are stored in t
 
 ## Deferred provider research
 
-Detailed disclosures for former direct API and Gemini speech prototypes are preserved in [historical provider notes](history/provider-disclosures-pre-0.1.md). They do not describe selectable first-release routes. Future provider work must recheck current terms, pricing, retention and eligibility against primary sources before release.
+Detailed disclosures for former direct API and Gemini speech prototypes are preserved in [historical provider notes](history/provider-disclosures-pre-0.1.md). They do not describe selectable first-release routes. Future provider work must recheck current terms, retention and eligibility against primary sources before release.
